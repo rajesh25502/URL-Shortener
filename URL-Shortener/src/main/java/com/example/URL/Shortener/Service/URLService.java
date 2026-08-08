@@ -11,6 +11,6 @@ public interface URLService {
     public Url generateShortLink(UrlDto urlDTO);
     public Url persistShortLink(Url url);
     public Url getEncodedURL(String url);
-    public void deleteShortLink(URL url);
+    public void deleteShortLink(Url url);
 
 }
