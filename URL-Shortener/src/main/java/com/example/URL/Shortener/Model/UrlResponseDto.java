@@ -1,7 +1,12 @@
 package com.example.URL.Shortener.Model;
 
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
 import java.time.LocalDateTime;
 
+@NoArgsConstructor
+@Data
 public class UrlResponseDto {
     private String originalUrl;
     private String shortLink;

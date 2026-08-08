@@ -1,5 +1,10 @@
 package com.example.URL.Shortener.Model;
 
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@NoArgsConstructor
+@Data
 public class UrlErrorResponseDto {
     private String status;
     private String error;
